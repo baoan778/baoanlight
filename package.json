@@ -83,10 +83,10 @@
     "url": "https://github.com/baoan778/baoanlight/issues"
   },
   "devDependencies": {
-    "@playwright/test": "^1.65.1",
-    "eslint": "^10.15.0",
-    "globals": "^17.14.0",
-    "three": "^0.187.0"
+    "@playwright/test": "^1.66.1",
+    "eslint": "^10.17.0",
+    "globals": "^17.15.0",
+    "three": "^0.188.0"
   },
   "dependencies": {
     "@modelcontextprotocol/sdk": "^1.32.2",
